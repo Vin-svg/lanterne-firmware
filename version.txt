@@ -1,2 +1,2 @@
-2
-firmware-2.bin
+3
+firmware-3.bin
