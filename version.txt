@@ -1,2 +1,2 @@
-4
-firmware-4.bin
+5
+firmware-5.bin
